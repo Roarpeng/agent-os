@@ -189,7 +189,9 @@
       "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
       "https://simonwillison.net/2026/Nov/26/hn-50651685/",
       "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
+      "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -808,7 +810,10 @@
       "gh-28465463309",
       "gh-21540542048",
       "gh-28455434673",
-      "gh-28427283551"
+      "gh-28427283551",
+      "gh-28584723616",
+      "gh-28554976983",
+      "gh-28535471624"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
