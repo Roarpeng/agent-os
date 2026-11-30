@@ -191,7 +191,10 @@
       "https://simonwillison.net/2026/Nov/27/datasette-charts/",
       "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
       "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+      "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "https://simonwillison.net/2026/Nov/28/datasette-charts/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -239,7 +242,8 @@
       "https://lucumr.pocoo.org/2026/10/6/codemode/",
       "https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/",
       "https://lucumr.pocoo.org/2026/11/9/irontown/",
-      "https://lucumr.pocoo.org/2026/11/25/poisoning/"
+      "https://lucumr.pocoo.org/2026/11/25/poisoning/",
+      "https://lucumr.pocoo.org/2026/11/28/bob/"
     ],
     "hn:Karpathy": [
       "hn-49931968",
@@ -813,7 +817,10 @@
       "gh-28427283551",
       "gh-28584723616",
       "gh-28554976983",
-      "gh-28535471624"
+      "gh-28535471624",
+      "gh-28710744511",
+      "gh-28706510300",
+      "gh-28702782452"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
