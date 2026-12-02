@@ -198,7 +198,12 @@
       "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
       "https://simonwillison.net/2026/Nov/30/week-progress/",
       "https://simonwillison.net/2026/Nov/23/llm-glm/",
-      "https://simonwillison.net/2026/Nov/23/datasette/"
+      "https://simonwillison.net/2026/Nov/23/datasette/",
+      "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "https://simonwillison.net/2026/Dec/1/ty/",
+      "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "https://simonwillison.net/2026/Dec/1/datasette/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -535,7 +540,9 @@
       "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
       "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
       "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
-      "https://latent.space/p/canva/"
+      "https://latent.space/p/canva/",
+      "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -603,7 +610,8 @@
       "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
       "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
       "https://www.interconnects.ai/p/open-source-ai-without-jensen",
-      "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post"
+      "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model"
     ],
     "rss:https://baoyu.io/feed.xml": [
       "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land",
@@ -831,7 +839,8 @@
       "gh-28702782452",
       "gh-28831384356",
       "gh-28822334342",
-      "gh-28816871800"
+      "gh-28816871800",
+      "gh-22041819586"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
