@@ -203,7 +203,12 @@
       "https://simonwillison.net/2026/Dec/1/datasette-2/",
       "https://simonwillison.net/2026/Dec/1/ty/",
       "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-      "https://simonwillison.net/2026/Dec/1/datasette/"
+      "https://simonwillison.net/2026/Dec/1/datasette/",
+      "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "https://simonwillison.net/2026/Dec/2/datasette/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -542,7 +547,9 @@
       "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
       "https://latent.space/p/canva/",
       "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-      "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/"
+      "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -840,7 +847,12 @@
       "gh-28831384356",
       "gh-28822334342",
       "gh-28816871800",
-      "gh-22041819586"
+      "gh-22041819586",
+      "gh-29067107876",
+      "gh-29051073888",
+      "gh-29047550447",
+      "gh-22174081630",
+      "gh-29040658897"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
