@@ -212,7 +212,10 @@
       "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
       "https://simonwillison.net/2026/Dec/4/talk-python/",
       "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "https://simonwillison.net/2026/Dec/4/november/"
+      "https://simonwillison.net/2026/Dec/4/november/",
+      "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -558,7 +561,8 @@
       "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
       "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
       "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-      "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+      "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -865,7 +869,10 @@
       "gh-29192065239",
       "gh-29143991558",
       "gh-29131395459",
-      "gh-29096814373"
+      "gh-29096814373",
+      "gh-29270492458",
+      "gh-22405110036",
+      "gh-29244510941"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
