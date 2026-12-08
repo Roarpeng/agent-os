@@ -217,7 +217,10 @@
       "https://simonwillison.net/2026/Dec/5/datasette-llm/",
       "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
       "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+      "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "https://simonwillison.net/2026/Dec/7/llm/",
+      "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -566,7 +569,9 @@
       "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
       "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
       "https://latent.space/p/aisys/",
-      "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/"
+      "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "https://latent.space/p/multiply/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -635,7 +640,8 @@
       "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
       "https://www.interconnects.ai/p/open-source-ai-without-jensen",
       "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-      "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model"
+      "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "https://www.interconnects.ai/p/rsis-human-factors"
     ],
     "rss:https://baoyu.io/feed.xml": [
       "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land",
@@ -878,7 +884,13 @@
       "gh-22405110036",
       "gh-29244510941",
       "gh-29408049494",
-      "gh-22510264465"
+      "gh-22510264465",
+      "gh-29506379675",
+      "gh-29483254254",
+      "gh-22632569988",
+      "gh-22609013287",
+      "gh-29456936223",
+      "gh-29428917481"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
