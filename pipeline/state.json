@@ -220,7 +220,13 @@
       "https://simonwillison.net/2026/Dec/6/datasette-apps/",
       "https://simonwillison.net/2026/Dec/7/llm/",
       "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
+      "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "https://simonwillison.net/2026/Dec/9/datasette/",
+      "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "https://simonwillison.net/2026/Dec/8/earshot/",
+      "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "https://simonwillison.net/2026/Dec/8/datasette/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -571,7 +577,10 @@
       "https://latent.space/p/aisys/",
       "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
       "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
-      "https://latent.space/p/multiply/"
+      "https://latent.space/p/multiply/",
+      "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "https://latent.space/p/apify/",
+      "https://latent.space/p/time-travel/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -890,7 +899,9 @@
       "gh-22632569988",
       "gh-22609013287",
       "gh-29456936223",
-      "gh-29428917481"
+      "gh-29428917481",
+      "gh-29592440257",
+      "gh-22782664553"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
