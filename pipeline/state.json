@@ -232,7 +232,10 @@
       "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
       "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "https://simonwillison.net/2026/Dec/7/datasette-release-notes/"
+      "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -367,7 +370,8 @@
       "hn-50661971",
       "hn-50659297",
       "hn-50658997",
-      "hn-50823168"
+      "hn-50823168",
+      "hn-50855297"
     ],
     "rss:https://hamel.dev/index.xml": [
       "https://hamel.dev/blog/posts/claude-auto-evals/",
@@ -589,7 +593,8 @@
       "https://latent.space/p/apify/",
       "https://latent.space/p/time-travel/",
       "https://latent.space/p/decision-models-security/",
-      "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/"
+      "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "https://latent.space/p/lovable/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -659,7 +664,8 @@
       "https://www.interconnects.ai/p/open-source-ai-without-jensen",
       "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
       "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-      "https://www.interconnects.ai/p/rsis-human-factors"
+      "https://www.interconnects.ai/p/rsis-human-factors",
+      "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
     ],
     "rss:https://baoyu.io/feed.xml": [
       "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land",
@@ -914,7 +920,9 @@
       "gh-29714130287",
       "gh-29692098307",
       "gh-22926733187",
-      "gh-29666404193"
+      "gh-29666404193",
+      "gh-29810107922",
+      "gh-23030593460"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
