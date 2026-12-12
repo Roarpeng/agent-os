@@ -235,7 +235,10 @@
       "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
       "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
       "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+      "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -594,7 +597,9 @@
       "https://latent.space/p/time-travel/",
       "https://latent.space/p/decision-models-security/",
       "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-      "https://latent.space/p/lovable/"
+      "https://latent.space/p/lovable/",
+      "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -618,7 +623,8 @@
       "https://magazine.sebastianraschka.com/p/qwen3-from-scratch",
       "https://magazine.sebastianraschka.com/p/from-gpt-2-to-gpt-oss-analyzing-the",
       "https://magazine.sebastianraschka.com/p/building-reasoning-models",
-      "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings"
+      "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+      "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
     ],
     "rss:https://huyenchip.com/feed.xml": [
       "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
@@ -922,7 +928,9 @@
       "gh-22926733187",
       "gh-29666404193",
       "gh-29810107922",
-      "gh-23030593460"
+      "gh-23030593460",
+      "gh-29906244516",
+      "gh-23154848115"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
