@@ -238,7 +238,9 @@
       "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
       "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
       "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+      "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -287,7 +289,8 @@
       "https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/",
       "https://lucumr.pocoo.org/2026/11/9/irontown/",
       "https://lucumr.pocoo.org/2026/11/25/poisoning/",
-      "https://lucumr.pocoo.org/2026/11/28/bob/"
+      "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "https://lucumr.pocoo.org/2026/12/12/debugging-routers/"
     ],
     "hn:Karpathy": [
       "hn-49931968",
@@ -930,7 +933,9 @@
       "gh-29810107922",
       "gh-23030593460",
       "gh-29906244516",
-      "gh-23154848115"
+      "gh-23154848115",
+      "gh-23249578549",
+      "gh-23233665689"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
