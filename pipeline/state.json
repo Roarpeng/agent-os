@@ -240,7 +240,9 @@
       "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
       "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
       "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+      "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -290,7 +292,8 @@
       "https://lucumr.pocoo.org/2026/11/9/irontown/",
       "https://lucumr.pocoo.org/2026/11/25/poisoning/",
       "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "https://lucumr.pocoo.org/2026/12/12/debugging-routers/"
+      "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"
     ],
     "hn:Karpathy": [
       "hn-49931968",
@@ -457,7 +460,8 @@
       "https://eugeneyan.com/speaking/netflix-prs",
       "https://eugeneyan.com/writing/prompting",
       "https://eugeneyan.com/writing/anti",
-      "https://eugeneyan.com/writing/public-evals"
+      "https://eugeneyan.com/writing/public-evals",
+      "https://eugeneyan.com/speaking/neurips-2026"
     ],
     "rss:https://www.latent.space/feed": [
       "https://www.latent.space/p/airbnb",
@@ -674,7 +678,8 @@
       "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
       "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
       "https://www.interconnects.ai/p/rsis-human-factors",
-      "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
+      "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
     ],
     "rss:https://baoyu.io/feed.xml": [
       "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land",
@@ -935,7 +940,11 @@
       "gh-29906244516",
       "gh-23154848115",
       "gh-23249578549",
-      "gh-23233665689"
+      "gh-23233665689",
+      "gh-30118327029",
+      "gh-30076465219",
+      "gh-30064497322",
+      "gh-30040226363"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
