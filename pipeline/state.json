@@ -242,7 +242,11 @@
       "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
       "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
       "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -380,7 +384,8 @@
       "hn-50659297",
       "hn-50658997",
       "hn-50823168",
-      "hn-50855297"
+      "hn-50855297",
+      "hn-50902942"
     ],
     "rss:https://hamel.dev/index.xml": [
       "https://hamel.dev/blog/posts/claude-auto-evals/",
@@ -606,7 +611,8 @@
       "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
       "https://latent.space/p/lovable/",
       "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-      "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+      "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -679,7 +685,8 @@
       "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
       "https://www.interconnects.ai/p/rsis-human-factors",
       "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
-      "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+      "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
     ],
     "rss:https://baoyu.io/feed.xml": [
       "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land",
@@ -944,7 +951,9 @@
       "gh-30118327029",
       "gh-30076465219",
       "gh-30064497322",
-      "gh-30040226363"
+      "gh-30040226363",
+      "gh-30265492640",
+      "gh-30253984470"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
