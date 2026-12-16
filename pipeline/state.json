@@ -246,7 +246,12 @@
       "https://simonwillison.net/2026/Dec/15/hn-50906511/",
       "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
       "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+      "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "https://simonwillison.net/2026/Dec/16/datasette/",
+      "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -385,7 +390,8 @@
       "hn-50658997",
       "hn-50823168",
       "hn-50855297",
-      "hn-50902942"
+      "hn-50902942",
+      "hn-50910377"
     ],
     "rss:https://hamel.dev/index.xml": [
       "https://hamel.dev/blog/posts/claude-auto-evals/",
@@ -612,7 +618,9 @@
       "https://latent.space/p/lovable/",
       "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
       "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-      "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+      "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "https://latent.space/p/harbor/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -953,7 +961,9 @@
       "gh-30064497322",
       "gh-30040226363",
       "gh-30265492640",
-      "gh-30253984470"
+      "gh-30253984470",
+      "gh-23645709458",
+      "gh-30308500379"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
