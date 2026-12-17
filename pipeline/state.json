@@ -251,7 +251,10 @@
       "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
       "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
       "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+      "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -620,7 +623,8 @@
       "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
       "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
       "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "https://latent.space/p/harbor/"
+      "https://latent.space/p/harbor/",
+      "https://latent.space/p/dyno/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -963,7 +967,11 @@
       "gh-30265492640",
       "gh-30253984470",
       "gh-23645709458",
-      "gh-30308500379"
+      "gh-30308500379",
+      "gh-30403075709",
+      "gh-23764862394",
+      "gh-23763153095",
+      "gh-23751368524"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
