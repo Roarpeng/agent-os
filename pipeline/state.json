@@ -254,7 +254,12 @@
       "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
       "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
+      "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -410,7 +415,8 @@
       "https://hamel.dev/blog/posts/llm-judge/",
       "https://hamel.dev/blog/posts/course/",
       "https://hamel.dev/blog/posts/drift/",
-      "https://hamel.dev/blog/posts/decision-model-evals/"
+      "https://hamel.dev/blog/posts/decision-model-evals/",
+      "https://hamel.dev/blog/posts/benchmarks/"
     ],
     "rss:https://eugeneyan.com/rss/": [
       "https://eugeneyan.com//writing/cybersecurity-evals/",
@@ -624,7 +630,11 @@
       "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
       "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
       "https://latent.space/p/harbor/",
-      "https://latent.space/p/dyno/"
+      "https://latent.space/p/dyno/",
+      "https://latent.space/p/ainews-claude-conjectures/",
+      "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "https://latent.space/p/langchain-agents/",
+      "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -971,7 +981,8 @@
       "gh-30403075709",
       "gh-23764862394",
       "gh-23763153095",
-      "gh-23751368524"
+      "gh-23751368524",
+      "gh-30437496536"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
