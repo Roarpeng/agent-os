@@ -259,7 +259,14 @@
       "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
       "https://simonwillison.net/2026/Dec/17/datasette-paper/",
       "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+      "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -634,7 +641,10 @@
       "https://latent.space/p/ainews-claude-conjectures/",
       "https://latent.space/p/top-5-ai-dev-trends-2026/",
       "https://latent.space/p/langchain-agents/",
-      "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+      "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "https://latent.space/p/ainews-gpt-live-1-2/",
+      "https://latent.space/p/databricks-unity-ontology/",
+      "https://latent.space/p/atlassian/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -982,7 +992,17 @@
       "gh-23764862394",
       "gh-23763153095",
       "gh-23751368524",
-      "gh-30437496536"
+      "gh-30437496536",
+      "gh-30610353408",
+      "gh-30592251467",
+      "gh-30569871101",
+      "gh-24014230799",
+      "gh-24013894459",
+      "gh-30563209025",
+      "gh-23999568381",
+      "gh-23994022515",
+      "gh-23987487141",
+      "gh-23986771965"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
