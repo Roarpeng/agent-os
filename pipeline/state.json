@@ -266,7 +266,9 @@
       "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
       "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
       "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+      "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -669,7 +671,8 @@
       "https://magazine.sebastianraschka.com/p/from-gpt-2-to-gpt-oss-analyzing-the",
       "https://magazine.sebastianraschka.com/p/building-reasoning-models",
       "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-      "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+      "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
     ],
     "rss:https://huyenchip.com/feed.xml": [
       "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
@@ -718,7 +721,8 @@
       "https://www.interconnects.ai/p/rsis-human-factors",
       "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
       "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-      "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
+      "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
     ],
     "rss:https://baoyu.io/feed.xml": [
       "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land",
@@ -1002,7 +1006,12 @@
       "gh-23999568381",
       "gh-23994022515",
       "gh-23987487141",
-      "gh-23986771965"
+      "gh-23986771965",
+      "gh-30698024320",
+      "gh-30697255185",
+      "gh-30688270870",
+      "gh-30666856345",
+      "gh-24081856518"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
