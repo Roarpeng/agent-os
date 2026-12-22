@@ -269,7 +269,10 @@
       "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
       "https://simonwillison.net/2026/Dec/19/datasette-io/",
       "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+      "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "https://simonwillison.net/2026/Dec/21/datasette-files/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -647,7 +650,10 @@
       "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
       "https://latent.space/p/ainews-gpt-live-1-2/",
       "https://latent.space/p/databricks-unity-ontology/",
-      "https://latent.space/p/atlassian/"
+      "https://latent.space/p/atlassian/",
+      "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "https://latent.space/p/yc-ai/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -673,7 +679,9 @@
       "https://magazine.sebastianraschka.com/p/building-reasoning-models",
       "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
       "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-      "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+      "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"
     ],
     "rss:https://huyenchip.com/feed.xml": [
       "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
