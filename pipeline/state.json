@@ -272,7 +272,12 @@
       "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "https://simonwillison.net/2026/Dec/21/datasette-files/"
+      "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -412,7 +417,8 @@
       "hn-50823168",
       "hn-50855297",
       "hn-50902942",
-      "hn-50910377"
+      "hn-50910377",
+      "hn-51007925"
     ],
     "rss:https://hamel.dev/index.xml": [
       "https://hamel.dev/blog/posts/claude-auto-evals/",
@@ -1026,7 +1032,14 @@
       "gh-30800556160",
       "gh-30799987431",
       "gh-24182642303",
-      "gh-30763720870"
+      "gh-30763720870",
+      "gh-31005954911",
+      "gh-24493256451",
+      "gh-24492818917",
+      "gh-24492427172",
+      "gh-30980316274",
+      "gh-30953857711",
+      "gh-30952090281"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
