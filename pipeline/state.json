@@ -277,7 +277,9 @@
       "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
       "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
       "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
+      "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "https://simonwillison.net/2026/Dec/23/boris-cherny/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -418,7 +420,8 @@
       "hn-50855297",
       "hn-50902942",
       "hn-50910377",
-      "hn-51007925"
+      "hn-51007925",
+      "hn-51032378"
     ],
     "rss:https://hamel.dev/index.xml": [
       "https://hamel.dev/blog/posts/claude-auto-evals/",
@@ -659,7 +662,9 @@
       "https://latent.space/p/atlassian/",
       "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
       "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "https://latent.space/p/yc-ai/"
+      "https://latent.space/p/yc-ai/",
+      "https://latent.space/p/openai-agentic-modes/",
+      "https://latent.space/p/ainews-openhands-micro1/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -1039,7 +1044,11 @@
       "gh-24492427172",
       "gh-30980316274",
       "gh-30953857711",
-      "gh-30952090281"
+      "gh-30952090281",
+      "gh-31107193316",
+      "gh-31105337785",
+      "gh-31070330455",
+      "gh-24563667885"
     ]
   },
   "last_run": "2026-10-02T13:31:22"
