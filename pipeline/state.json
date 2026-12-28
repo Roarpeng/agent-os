@@ -284,7 +284,10 @@
       "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
+      "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "https://simonwillison.net/2026/Dec/27/hn-51072289/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -335,7 +338,8 @@
       "https://lucumr.pocoo.org/2026/11/25/poisoning/",
       "https://lucumr.pocoo.org/2026/11/28/bob/",
       "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
-      "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"
+      "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
     ],
     "hn:Karpathy": [
       "hn-49931968",
