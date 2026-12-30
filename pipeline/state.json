@@ -287,7 +287,10 @@
       "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
       "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+      "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -430,7 +433,8 @@
       "hn-50902942",
       "hn-50910377",
       "hn-51007925",
-      "hn-51032378"
+      "hn-51032378",
+      "hn-51109767"
     ],
     "rss:https://hamel.dev/index.xml": [
       "https://hamel.dev/blog/posts/claude-auto-evals/",
@@ -679,7 +683,8 @@
       "https://latent.space/p/ainews-agent-oversight/",
       "https://latent.space/p/goodfire-2/",
       "https://latent.space/p/ainews-declaude/",
-      "https://latent.space/p/ai-media-2026/"
+      "https://latent.space/p/ai-media-2026/",
+      "https://latent.space/p/dailygram/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -757,7 +762,8 @@
       "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
       "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
       "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-      "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+      "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "https://www.interconnects.ai/p/2026-interconnects-year-in-review"
     ],
     "rss:https://baoyu.io/feed.xml": [
       "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land",
