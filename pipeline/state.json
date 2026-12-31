@@ -290,7 +290,8 @@
       "https://simonwillison.net/2026/Dec/27/hn-51072289/",
       "https://simonwillison.net/2026/Dec/30/jarvis/",
       "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "https://simonwillison.net/2026/Dec/30/helen-toner/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -684,7 +685,10 @@
       "https://latent.space/p/goodfire-2/",
       "https://latent.space/p/ainews-declaude/",
       "https://latent.space/p/ai-media-2026/",
-      "https://latent.space/p/dailygram/"
+      "https://latent.space/p/dailygram/",
+      "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "https://latent.space/p/ainews-gemini-4-breach/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
