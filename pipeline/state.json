@@ -291,7 +291,10 @@
       "https://simonwillison.net/2026/Dec/30/jarvis/",
       "https://simonwillison.net/2026/Dec/30/amos-wenger/",
       "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "https://simonwillison.net/2026/Dec/30/helen-toner/"
+      "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
     ],
     "rss:https://lilianweng.github.io/index.xml": [
       "https://lilianweng.github.io/posts/2026-07-04-harness/",
@@ -688,7 +691,9 @@
       "https://latent.space/p/dailygram/",
       "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
       "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
-      "https://latent.space/p/ainews-gemini-4-breach/"
+      "https://latent.space/p/ainews-gemini-4-breach/",
+      "https://latent.space/p/ainews-grok-5/",
+      "https://latent.space/p/2026-recap/"
     ],
     "rss:https://magazine.sebastianraschka.com/feed": [
       "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
@@ -716,7 +721,8 @@
       "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
       "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
       "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
-      "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"
+      "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
     ],
     "rss:https://huyenchip.com/feed.xml": [
       "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
